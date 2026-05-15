@@ -1,0 +1,11 @@
+streamlit
+fastapi
+uvicorn
+pandas
+numpy
+plotly
+requests
+pydantic
+yfinance
+torch
+scikit-learn
